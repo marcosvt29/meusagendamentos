@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendamentos Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>📅 Meus Agendamentos</h1>
+    <div class="actions">
+      <button id="btnNovo" class="btn-primary">+ Criar Novo</button>
+      <button id="btnPDF" class="btn-secondary">📄 Exportar PDF</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="agendamentosContainer" class="grid-agendamentos"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-card">
+      <span class="close-btn">&times;</span>
+      <h2>Novo Agendamento</h2>
+
+      <label>Nome:</label>
+      <input type="text" id="nome" placeholder="Digite o nome">
+
+      <label>Data:</label>
+      <input type="date" id="data">
+
+      <label>Hora:</label>
+      <input type="time" id="hora">
+
+      <label>Observações:</label>
+      <textarea id="obs" rows="3" placeholder="Observações..."></textarea>
+
+      <button id="btnSalvar" class="btn-primary full">Salvar Agendamento</button>
+    </div>
+  </div>
+
+  <!-- Biblioteca para gerar PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
